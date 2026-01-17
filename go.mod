@@ -5,6 +5,7 @@ go 1.25.4
 require (
 	fyne.io/fyne/v2 v2.7.2
 	github.com/gen2brain/beeep v0.11.2
+	github.com/google/uuid v1.6.0
 )
 
 require (
